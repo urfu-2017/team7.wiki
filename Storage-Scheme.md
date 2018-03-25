@@ -14,6 +14,8 @@
 
 ## User
 Ключ hruDB : Users
+
+_все пользователи хранятся под одним ключом и фильтруются на сервере._
  - userId : String
  - username : String
  - avatarUrl : String
